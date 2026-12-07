@@ -1,0 +1,7 @@
+# SSMS / OS files
+*.bak
+*.ldf
+*.mdf
+.DS_Store
+Thumbs.db
+.vscode/
